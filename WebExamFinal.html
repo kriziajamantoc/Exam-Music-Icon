@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Taylor Swift Discography</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f0eef0;
+    font-family:'Playfair Display', serif;
+}
+
+.container{
+    width:1000px;
+    margin:auto;
+    background: rgb(255, 255, 237);
+}
+
+/* NAVIGATION */
+nav{
+    background:#b89ec7;
+    padding:18px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:flex-end;
+    gap:30px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#851185;
+    font-weight:bold;
+    font-size:20px;
+}
+nav a:hover{
+    color:#530586;
+    background:#dbadfa;
+    padding:8px 12px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+/* HOME */
+.home{
+    text-align:center;
+    padding:30px;
+}
+
+.home h1{
+    font-family:'Great Vibes', cursive;
+    color:#c49ad8;
+    font-size:70px;
+    margin-bottom:10px;
+}
+
+.home img{
+    width:250px;
+    height:350px;
+    object-fit:cover;
+}
+
+.home h2{
+    color:#c49ad8;
+    font-size:40px;
+    margin-top:20px;
+}
+
+/* TRACKS SECTION */
+.tracks{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:60px 40px;
+}
+
+.left-card{
+    width:420px;
+    background:#d1bfdd;
+    padding:15px;
+}
+
+.left-card video{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+.left-card p{
+    color:#8c5d87;
+    font-size:20px;
+    margin-top:15px;
+    line-height:1.6;
+}
+
+.right-card{
+    width:420px;
+    background:hsl(305, 39%, 87%);
+    border:1px solid #eb9fda;
+    padding:30px;
+}
+
+.right-card h2{
+    text-align:center;
+    color:#8e5186;
+    font-size:45px;
+    margin-bottom:30px;
+}
+
+.right-card ol{
+    color:#8c5d87;
+    font-size:20px;
+    line-height:1.8;
+    margin-left:20px;
+}
+
+.featured{
+    margin-top:30px;
+    color:#8c5d87;
+    font-size:25px;
+}
+
+audio{
+    width:100%;
+    margin-top:25px;
+}
+
+/* ALBUMS */
+.albums{
+    background:#e2e1f7;
+    text-align:center;
+    padding:80px;
+}
+
+.album-gallery{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+}
+
+.album-gallery img{
+    width:200px;
+    height:200px;
+    object-fit:cover;
+    border: 3px solid, rgb(130, 114, 138);
+}
+
+.albums h2{
+    margin-top:40px;
+    color:#7c4791;
+    font-size:60px;
+}
+
+/* CONTACT */
+.contact{
+    background:#fff5f5;
+    text-align:center;
+    padding:60px;
+}
+
+.contact h2{
+    color:#bb87aa;
+    font-size:50px;
+    margin-bottom:30px;
+}
+
+/* NEW LAYOUT */
+.contact-wrapper{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+    align-items:flex-start;
+}
+
+.contact form{
+    flex:1;
+    min-width:300px;
+}
+
+.contact input{
+    width:300px;
+    padding:15px;
+    margin:10px;
+    border:none;
+    font-size:20px;
+    text-align:center;
+}
+
+.contact textarea{
+    width:300px;
+    height:120px;
+    border:none;
+    border-radius:20px;
+    background:#ebb4d0;
+    padding:15px;
+    font-size:18px;
+}
+
+.contact button{
+    display:block;
+    margin:20px auto;
+    padding:12px 30px;
+    border:none;
+    background:#c49ad8;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.map{
+    flex:1;
+    min-width:300px;
+}
+
+.map iframe{
+    width:100%;
+    height:350px;
+    border:0;
+    border-radius:15px;
+}
+
+/* FOOTER */
+footer{
+    margin-top:20px;
+    font-size:12px;
+    color:gray;
+    letter-spacing:1px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- NAV -->
+<nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#tracks">Tracks</a></li>
+        <li><a href="#albums">Albums</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HOME -->
+<section class="home" id="home">
+    <h1>Taylor Swift</h1>
+    <img src="mainphoto.WEBP" alt="Taylor Swift">
+    <h2>Taylor Swift Discography</h2>
+</section>
+
+<!-- TRACKS -->
+<section class="tracks" id="tracks">
+
+    <div class="left-card">
+        <video controls>
+    <source src="lover_mv.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+        <p><strong>Music Video: Lover</strong></p>
+        <p>
+            Lover is one of Taylor Swift's most popular albums,
+            featuring songs about love, memories, and growing up.
+        </p>
+    </div>
+
+    <div class="right-card">
+        <h2>The Tracks</h2>
+        <ol>
+            <li>I Forgot That You Existed</li>
+            <li>Cruel Summer</li>
+            <li>Lover</li>
+            <li>The Man</li>
+            <li>The Archer</li>
+        </ol>
+
+        <p class="featured">Featured Song: Cruel Summer</p>
+
+        <audio controls>
+            <source src="audio_cruel.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+</section>
+
+<!-- ALBUMS -->
+<section class="albums" id="albums">
+
+    <div class="album-gallery">
+        <img src="album1.JPG">
+        <img src="album2.PNG">
+        <img src="album3.JPG">
+    </div>
+
+    <h2>Album Hits</h2>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <h2>Get in Touch</h2>
+
+    <div class="contact-wrapper">
+
+        <!-- LEFT -->
+       <form action="contact.php" method="POST">
+
+    <input type="text" name="name" placeholder="Name" required>
+    <br>
+
+    <input type="email" name="email" placeholder="Email" required>
+    <br>
+
+    <textarea name="message" placeholder="Message" required></textarea>
+
+    <button type="submit">Send</button>
+
+</form>
+
+        <!-- RIGHT -->
+        <div class="map">
+            <iframe  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3920.675378434467!2d122.9633812740863!3d10.682285660925077!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33aed10b2d6ab40f%3A0x7b334e56814f5b47!2sLa%20Salle%20Ave%2C%20Bacolod%2C%20Negros%20Occidental!5e0!3m2!1sen!2sph!4v1782091243539!5m2!1sen!2sph" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                
+            </iframe>
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 TAYLOR SWIFT PRODUCTIONS <br>
+        ALL RIGHTS RESERVED. CLEAN & MINIMALIST EDITION.
+    </footer>
+
+</section>
+
+</div>
+
+<script>
+document.querySelectorAll("nav a").forEach(link => {
+    link.addEventListener("click", function(event) {
+        event.preventDefault();
+        const targetId = this.getAttribute("href");
+        const targetSection = document.querySelector(targetId);
+
+        targetSection.scrollIntoView({
+            behavior: "smooth"
+        });
+    });
+});
+</script>
+
+</body>
+</html>
